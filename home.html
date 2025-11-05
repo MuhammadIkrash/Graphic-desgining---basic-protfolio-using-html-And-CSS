@@ -10,7 +10,7 @@
 
 <body>
     <h1 class="Head">
-        <center >
+        <center>
             Welcome To My Website
         </center>
     </h1>
@@ -38,7 +38,7 @@
         </ul>
     </nav>
     <hr />
-    <h1 > 
+    <h1>
         <center>
             About Me
         </center>
@@ -72,18 +72,25 @@
         <input type="button" name="SMS" id="SMS" value="SMS">
         <button> Suscribe</button>
     </div> -->
-     <dl>
+    <dl>
         <dt>
-           My Hobbies :
+            My Hobbies :
         </dt>
         <dd>
-           My Hobbies Is Playing Game , Reading Book , Watching Docomantry And Making Food .
+            My Hobbies Is Playing Game , Reading Book , Watching Docomantry And Making Food .
         </dd>
     </dl>
-    <fieldset>
+    <fieldset id="SENDMESSAGE">
+        <legend>SEND A MESSAGE</legend>
         <form action="#" method="get">
-            <label for=""></label>
-            <input type="text">
+            <label for="Email"> YOUR Email</label>
+            <input type="Email" id="Email" placeholder="YOUR Email" name="your Email" required="required">
+            <br />
+            <span id="YM">YOUR MESSAGE</span>
+            <br />
+            <textarea name="YOUR MESSAGE" id="YOURMESSAGE" required="required" placeholder="YOUR MESSAGE"></textarea>
+            <br />
+            <input type="submit" value="SEND" id="SEND">
         </form>
     </fieldset>
 

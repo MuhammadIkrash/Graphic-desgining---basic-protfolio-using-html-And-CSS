@@ -1,4 +1,6 @@
 * {
+    /* margin: 0;
+    padding: 0; */
     background-color: rgb(215, 243, 228);
 }
 
@@ -8,7 +10,7 @@
 
 a {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-font-size:medium;
+    font-size: medium;
     color: rgb(2, 99, 78);
 }
 
@@ -24,51 +26,137 @@ hr {
 
 
 }
-dt{ font-size: x-large;
+
+dt {
+    font-size: x-large;
     font-family: fantasy;
     color: rgb(14, 80, 5);
 }
-dd{
+
+dd {
     color: rgb(59, 192, 148);
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.s1{
+.s1 {
     background-color: rgba(128, 255, 0, 0.384);
     color: chocolate;
 }
-.s2{
+
+.s2 {
     background-color: rgba(128, 255, 0, 0.384);
     color: chocolate;
 }
-{
+
+    {
     color: rgb(17, 100, 100);
 }
-.button{
+
+.button {
     color: aliceblue;
 }
-.Head{
+
+.Head {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: #006920;
     font-size: xxx-large;
     stroke: rgb(0, 0, 0);
-   
+
 }
-span{
+
+span {
     color: #9edb0e;
     font-family: Arial, Helvetica, sans-serif;
     font-size: large;
 }
-.Head1{
+
+.Head1 {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: xxx-large;
     stroke: rgb(0, 0, 0);
-   color: #9edb0e;
+    color: #9edb0e;
 }
-.para{
+
+.para {
     color: #9edb0e;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     font-size: medium;
     font-style: oblique;
     flex-direction: row;
+}
+
+#Email {
+    columns: rgb(57, 66, 53);
+    background-color: rgb(145, 224, 182);
+}
+
+label {
+    color: #006920;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: medium;
+}
+
+#YM {
+    color: #006920;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+}
+
+#YOURMESSAGE {
+    color: rgb(57, 66, 53);
+    background-color: rgb(145, 224, 182);
+}
+
+#SENDMESSAGE {
+    color: #006920;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif font-size: larger;
+}
+
+#SEND {
+    color: #006920;
+    background-color: rgb(145, 224, 182);
+}
+
+#heading {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    stroke: rgb(0, 0, 0);
+    color: #006920;
+}
+
+/* input::placeholder{
+    color: #006920;
+}
+textarea::placeholder{
+    color: #006920;
+    font-family: Arial, Helvetica, sans-serif
+    font-size: small;
+} */
+.para {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    stroke: rgb(0, 0, 0);
+    color: #9edb0e;
+}
+
+#para {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    stroke: rgb(0, 0, 0);
+    color: #9edb0e;
+    background-color: rgba(186, 206, 159, 0.5);
+}
+
+#s1 {
+    color: #006920;
+}
+
+#s2 {
+    color: #006920;
+}
+#s3{
+    background-color: rgba(136, 199, 10,0.30);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #006920;
+    font-style: inherit;
 }
